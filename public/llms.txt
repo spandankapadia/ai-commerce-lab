@@ -1,0 +1,21 @@
+# Atlas AI Commerce
+
+Atlas AI Commerce is a premium AI-enabled commerce portfolio project for agentic shopping.
+
+## Primary pages
+
+- Home and storefront: /
+- Product pages: /products/nova-adaptive-jacket, /products/lumen-smart-weekender, /products/arc-home-scent-system, /products/vanta-recovery-kit
+
+## Machine-readable commerce endpoints
+
+- Merchant profile: /api/ucp/merchant
+- Product catalog: /api/ucp/catalog
+- Product availability: /api/ucp/availability
+- Cart pricing: /api/ucp/cart
+- Checkout: /api/ucp/checkout
+- Order status: /api/ucp/orders/AT-2048
+
+## Positioning
+
+This project demonstrates AI recommendations, UCP compatibility, Product schema markup, Open Graph metadata, SEO, GEO/AEO readiness, customer dashboards, admin dashboards, inventory management, Stripe checkout, Supabase-ready data access, and Vercel deployment patterns.
